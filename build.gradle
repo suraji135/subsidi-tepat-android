@@ -1,18 +1,4 @@
 
-plugins {
+plugins 
     id 'com.android.application' version '8.6.1' apply false
-}
 
-
-android {
-    namespace 'id.co.subsiditepat.webview'
-    compileSdk 35
-
-    defaultConfig {
-        applicationId 'id.co.subsiditepat.webview'
-        minSdk 29
-        targetSdk 35
-        versionCode 1
-        versionName '1.0'
-    }
-}
